@@ -1,0 +1,19 @@
+# media-listing-cutout-delivery-bg-remove-media-python-a
+
+> A typed Python workflow for removing listing image backgrounds and delivering cutouts.
+
+## What this repository proves
+
+User outcome: A small typed service that makes image processing and delivery state explicit.
+Use case: creator listing cutouts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.image.background_remove`
+
+Infrai capabilities used: image.background_remove, storage.bucket.create, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_cutout_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
